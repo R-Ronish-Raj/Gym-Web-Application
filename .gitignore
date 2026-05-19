@@ -1,0 +1,18 @@
+# Ignore local database credentials and environment files
+config/database.php
+
+# Ignore SQL dumps and generated exports
+database/*.sql
+
+# Ignore uploaded user files
+uploads/
+
+# Ignore common local environment files
+*.env
+*.env.local
+*.log
+
+# Ignore OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
